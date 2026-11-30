@@ -1,15 +1,19 @@
-# Pocket City · 斬龍山遺址文化公園與土城醫院
+# Pocket City · 土城
 
-新北市土城區金城路二段一帶 340 m × 340 m 的手繪等角小模型，單一 HTML，直接用瀏覽器開啟 `pocket-city-zhanlongshan.html` 即可（可離線）。
+新北市土城區的手繪等角小模型。每頁是單一 HTML，可離線開啟；可拖曳旋轉、滾輪縮放、切換季節。
 
-- 斬龍山丘地形、磨石子溜滑梯、考古沙坑、七彩噴泉廣場、新北市立土城醫院
-- 季節：春、梅雨、夏、冬，另有「夏夜噴泉」夜景
-- 可拖曳旋轉、滾輪縮放，下方按鈕切換視角
+線上瀏覽：https://weihuantsao.github.io/PocketCity/
+
+| 頁面 | 內容 |
+|---|---|
+| [`pocket-city-zhanlongshan.html`](pocket-city-zhanlongshan.html) | 斬龍山遺址文化公園與新北市立土城醫院（340 m）：山丘地形、磨石子溜滑梯、考古沙坑、七彩噴泉，另有「夏夜噴泉」夜景 |
+| [`pocket-city-haoshi.html`](pocket-city-haoshi.html) | 好室連連（青和街 210 號，200 m）：14 層住宅大樓、明德路一段街區，周邊建物描自正射影像 |
 
 ## 資料來源
 
 - 地圖：© OpenStreetMap contributors（ODbL）
-- 設施位置與山丘範圍：國土測繪中心 2024 正射影像（政府資料開放授權）
+- 設施位置、山丘範圍與 OSM 缺少的建物：國土測繪中心 2024 正射影像（政府資料開放授權）
+- 建物外觀：依網路照片與 Google 街景繪製（頁面不含照片本身）
 - 高程：Terrain Tiles（Mapzen / AWS Open Data，SRTM）
 - 文字資料與出處見頁面右上角 Field notes
 
